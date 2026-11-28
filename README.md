@@ -306,3 +306,67 @@ To compare the average monthly charges of customers who churned with those who r
 
 <img width="541" height="211" alt="{398A203A-8A9C-4572-A00C-41950B40CE5E}" src="https://github.com/user-attachments/assets/a99eeed8-eeb1-468e-95c2-bcc05d5a2d10" />
 
+## Data Representation and Key Insights
+
+This section presents the findings from the exploratory and descriptive analysis through visualisations created in Microsoft Excel. PivotTables and PivotCharts were used to examine customer churn patterns across three major categories: Demographics, Customer Account Information, and Services.
+
+The visualisations provide a clearer understanding of the factors associated with customer churn and help identify patterns that may influence customer retention.
+
+# Demographic Analysis
+
+This analysis examines customer churn across different demographic characteristics, including gender, senior citizen status, partner status, and dependent status. The objective is to identify differences in churn patterns among these customer groups.
+
+1. Churn by Gender
+
+To examine customer churn across male and female customers and identify differences in their customer retention patterns.
+
+Results and Key Insights:
+- Among female customers, 2,549 were retained, while 939 churned.
+- Among male customers, 2,625 were retained, while 930 churned.
+- Female customers recorded a slightly higher churn count (939) compared to male customers (930).
+- The difference in the number of churned customers between both gender groups was relatively small.
+
+<img width="627" height="224" alt="{83A2E244-22DE-4CC8-88E0-43D068E0BF27}" src="https://github.com/user-attachments/assets/2654de30-36ba-4714-ac85-2fc08e812871" />
+
+ Churn by Senior Citizen Status
+
+To examine customer churn across senior and non-senior customers and identify differences in their customer retention patterns.
+
+Results and Key Insights:
+- Among non-senior customers, 4,508 were retained, while 1,393 churned.
+- Among senior customers, 666 were retained, while 476 churned.
+- Non-senior customers recorded a higher churn count of 1,393 compared to 476 among senior customers.
+- Although the number of churned non-senior customers was higher, the senior customer group also recorded a notable number of churn cases relative to its smaller customer count.
+
+<img width="678" height="252" alt="{26125758-DA98-499B-91F0-C7B74DE86C79}" src="https://github.com/user-attachments/assets/33b11f09-4040-41ec-b147-758f068f71e5" />
+
+3. Churn by Partner Status
+
+To examine customer churn among customers with and without partners and identify differences in their customer retention patterns.
+
+Results and Key Insights:
+- Among customers without a partner, 2,441 were retained, while 1,200 churned.
+- Among customers with a partner, 2,733 were retained, while 669 churned.
+- Customers without partners recorded a higher churn count of 1,200 compared to 669 among customers with partners.
+- The difference of 531 churn cases suggests a noticeable difference in the observed churn counts between the two groups.
+
+<img width="625" height="274" alt="{9B7D6322-5174-4244-A34B-7F923FF01AFD}" src="https://github.com/user-attachments/assets/e4e0f916-02de-49b0-9507-8084ba66f973" />
+
+4. Churn by Dependents
+
+To examine customer churn among customers with and without dependents and identify differences in their customer retention patterns.
+
+Results and Key Insights:
+- Among customers without dependents, 3,390 were retained, while 1,543 churned.
+- Among customers with dependents, 1,784 were retained, while 326 churned.
+- Customers without dependents recorded a higher churn count of 1,543 compared to 326 among customers with dependents.
+- The difference of 1,217 churn cases indicates a noticeable difference in the observed churn counts between the two groups.
+
+<img width="645" height="264" alt="{4D0E2DBB-5699-4B28-A123-1C0E8119CF3E}" src="https://github.com/user-attachments/assets/f0f407b2-8c67-4423-8cd5-28d7309f81ef" />
+
+## Customer Account Analysis
+
+This analysis examines customer churn across different account-related characteristics, including tenure group, contract type, paperless billing, and payment method. The objective is to understand how customer account arrangements and subscription patterns relate to customer retention and churn behaviour.
+
+
+
