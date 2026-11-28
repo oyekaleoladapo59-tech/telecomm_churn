@@ -487,12 +487,66 @@ Results and Key Insights:
 - Customers without streaming movies recorded a slightly higher churn count of 938 compared to 818 among customers with streaming movies.
 - The difference in churn counts between the two streaming movie groups is relatively small.
 
+## RECOMMENDATIONS
 
+Based on the findings from the exploratory analysis and data visualisation, several customer churn patterns were identified across demographic characteristics, account arrangements, and subscribed services. The following recommendations are proposed to help the telecom company improve customer retention, strengthen customer satisfaction, and reduce customer attrition.
 
+1.  Strengthen Customer Retention During the Early Stages of Subscription
 
+The analysis revealed that short-tenure customers recorded 1,037 churn cases, compared with 294 among intermediate-tenure customers and 538 among long-tenure customers. This highlights the importance of paying closer attention to customers during the early stages of their relationship with the company.
 
+- Recommendation: The company should introduce a structured customer onboarding and engagement programme. This could include welcome messages, clear explanations of available services, follow-up communication, and early support to resolve customer complaints. Special attention should be given to customers within their first 12 months of subscription to improve their initial experience and encourage long-term loyalty.
 
+2. Encourage Customers to Adopt Longer-Term Contracts
 
+Monthly contract customers recorded 1,655 churn cases, compared with 166 among annually contracted customers and 48 among biennially contracted customers. This indicates a noticeable difference in observed churn counts across contract categories.
 
+- Recommendation: The company should develop attractive incentives that encourage customers to move from monthly subscriptions to longer-term contracts. These could include loyalty rewards, discounted renewal packages, additional service benefits, and flexible payment arrangements. However, the company should ensure that these offers provide genuine value rather than placing customers under unnecessary financial pressure.
 
+3. Investigate Customer Dissatisfaction with Fiber Optic Services
 
+Among the internet service categories, fiber optic customers recorded the highest churn count, with 1,297 departures. This makes the category an important area for further investigation.
+
+- Recommendation: The company should conduct a focused review of its fiber optic service experience. This should include examining network reliability, connection interruptions, internet speed, pricing, installation experience, and complaint resolution. Customer feedback should also be collected to identify specific service issues. Addressing the actual causes of dissatisfaction could help improve customer confidence and retention.
+
+4. Improve the Awareness and Value of Additional Security and Support Services
+
+Customers without online security recorded 1,461 churn cases, compared with 295 among customers with online security. Similarly, customers without technical support recorded 1,446 churn cases, compared with 310 among customers with technical support.
+
+- Recommendation: The company should review how it presents and delivers additional services such as online security and technical support. Customers should receive clear information about the benefits of these services, how they work, and how they can improve their subscription experience. The company could also consider affordable service bundles and accessible support packages. Further investigation should establish whether customers who subscribe to these services are more satisfied or differ in other important ways.
+   
+5. Review the Electronic Check Payment Experience
+
+Electronic check users recorded 1,071 churn cases, compared with 258 among automatic bank transfer users, 232 among automatic credit card users, and 308 among mailed check users.
+
+- Recommendation: The company should investigate the customer experience associated with electronic check payments. It should examine possible payment difficulties, transaction delays, payment failures, and the ease of completing transactions. Where appropriate, customers could be encouraged to use convenient automatic payment options through clear communication and simple enrolment processes. The objective should be to make subscription payments easier, more reliable, and more convenient.
+
+6. Review Paperless Billing and Customer Communication
+
+Customers using paperless billing recorded 1,400 churn cases, compared with 469 among customers who did not use paperless billing.
+
+- Recommendation: The company should examine whether customers using paperless billing receive clear, timely, and understandable billing information. It should review the accessibility of digital bills, payment notifications, subscription reminders, and communication channels. The aim should be to ensure that customers can easily understand their bills, track payments, and resolve billing-related concerns.
+
+7. Establish a Regular Customer Churn Monitoring System
+
+The analysis demonstrates the importance of examining customer churn across demographics, tenure, contracts, payment methods, and service subscriptions.
+
+- Recommendation: The company should establish a regular churn monitoring process using SQL and Excel dashboards. Important indicators such as total customers, churned customers, churn rate, average monthly charges, and customer retention patterns should be reviewed periodically. Comparing these indicators over time will help management identify emerging problems and evaluate whether retention initiatives are producing positive results.
+
+# Overall Recommendation:
+
+The telecom company should prioritise improving the early customer experience, strengthening fiber optic service delivery, encouraging suitable long-term subscriptions, reviewing electronic check payments, and improving access to valuable support services. These actions should be supported by continuous customer feedback and regular data monitoring to ensure that retention decisions are based on evidence and measurable results.
+
+## THE DASHBOARD
+
+## CONCLUSION
+
+This project analysed the Telco Customer Churn dataset to identify customer retention patterns and understand factors associated with customer attrition. MySQL was used for data cleaning, preparation, and exploratory analysis, while Microsoft Excel was used to create PivotTables, charts, and visual representations of the findings.
+
+The analysis examined churn across demographic characteristics, customer account information, payment methods, and subscribed services. Key findings highlighted notable churn patterns among short-tenure customers, monthly contract subscribers, fiber optic users, and customers without online security or technical support.
+
+Based on these findings, practical recommendations were provided to improve customer experience, strengthen retention strategies, and support data-driven business decisions.
+
+Overall, this project demonstrates how SQL and Excel can be applied to transform raw customer data into meaningful insights that help businesses better understand customer behaviour and make informed decisions.
+
+##THANK YOU
