@@ -549,4 +549,4 @@ Based on these findings, practical recommendations were provided to improve cust
 
 Overall, this project demonstrates how SQL and Excel can be applied to transform raw customer data into meaningful insights that help businesses better understand customer behaviour and make informed decisions.
 
-##THANK YOU
+## THANK YOU
