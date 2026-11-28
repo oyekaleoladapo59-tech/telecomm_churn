@@ -328,7 +328,7 @@ Results and Key Insights:
 
 <img width="627" height="224" alt="{83A2E244-22DE-4CC8-88E0-43D068E0BF27}" src="https://github.com/user-attachments/assets/2654de30-36ba-4714-ac85-2fc08e812871" />
 
- Churn by Senior Citizen Status
+2. Churn by Senior Citizen Status
 
 To examine customer churn across senior and non-senior customers and identify differences in their customer retention patterns.
 
@@ -338,7 +338,7 @@ Results and Key Insights:
 - Non-senior customers recorded a higher churn count of 1,393 compared to 476 among senior customers.
 - Although the number of churned non-senior customers was higher, the senior customer group also recorded a notable number of churn cases relative to its smaller customer count.
 
-<img width="678" height="252" alt="{26125758-DA98-499B-91F0-C7B74DE86C79}" src="https://github.com/user-attachments/assets/33b11f09-4040-41ec-b147-758f068f71e5" />
+<img width="596" height="255" alt="{C56BAD31-FD51-426F-8E4A-7216DBEDA0AC}" src="https://github.com/user-attachments/assets/6b045a78-fa16-4963-9c83-95912aa2d91f" />
 
 3. Churn by Partner Status
 
@@ -367,6 +367,132 @@ Results and Key Insights:
 ## Customer Account Analysis
 
 This analysis examines customer churn across different account-related characteristics, including tenure group, contract type, paperless billing, and payment method. The objective is to understand how customer account arrangements and subscription patterns relate to customer retention and churn behaviour.
+
+1. Churn by Tenure Group
+To examine customer churn across different tenure groups and understand how the length of a customer's relationship with the company relates to customer retention.
+
+Results and Key Insights:
+- Short Tenure: 1,149 customers were retained, while 1,037 churned.
+- Intermediate Tenure: 730 customers were retained, while 294 churned.
+- Long Tenure: 3,295 customers were retained, while 538 churned.
+- Short-tenure customers recorded the highest churn count of 1,037, while long-tenure customers recorded 538 churn cases.
+- The results show a noticeable difference in churn counts across the three tenure groups, with long-tenure customers accounting for the highest number of retained customers.
+
+2. Churn by Contract Type
+
+To examine customer churn across different contract types and understand how subscription commitments relate to customer retention.
+
+Results and Key Insights:
+- Annually: 1,307 customers were retained, while 166 churned.
+- Biennially: 1,647 customers were retained, while 48 churned.
+- Monthly: 2,220 customers were retained, while 1,655 churned.
+- Monthly contract customers recorded the highest churn count of 1,655, considerably higher than the other two contract categories.
+- Biennial contract customers recorded the lowest churn count, with only 48 customers leaving the company.
+- The findings reveal a noticeable difference in churn counts across contract types, with longer-term contracts recording fewer customer departures.
+
+3. Churn by Paperless Billing
+
+To examine customer churn among customers who use paperless billing and those who receive traditional paper bills, and identify differences in their customer retention patterns.
+
+Results and Key Insights:
+- No Paperless Billing: 2,403 customers were retained, while 469 churned.
+- Yes Paperless Billing: 2,771 customers were retained, while 1,400 churned.
+- Customers who used paperless billing recorded a higher churn count of 1,400 compared to 469 among customers who received paper bills.
+- The difference of 931 churn cases indicates a noticeable difference in the observed churn counts between the two groups.
+
+ 4. Churn by Payment Method
+
+To examine customer churn across different payment methods and identify differences in customer retention patterns based on how customers pay for their subscriptions.
+
+Results and Key Insights:
+- Bank Transfer (Automatic): 1,286 customers were retained, while 258 churned.
+- Credit Card (Automatic): 1,290 customers were retained, while 232 churned.
+- Electronic Check: 1,294 customers were retained, while 1,071 churned.
+- Mailed Check: 1,304 customers were retained, while 308 churned.
+- Electronic check recorded the highest churn count of 1,071, considerably higher than the other payment methods.
+- Credit card (automatic) recorded the lowest churn count, with 232 customers leaving the company.
+Both automatic payment methods recorded relatively lower churn counts compared to electronic check.
+
+<img width="942" height="438" alt="{96C23225-AEA8-4638-8041-9A2A0A18FE72}" src="https://github.com/user-attachments/assets/0b21fc9e-c643-492d-84d6-f6ea019a346c" />
+
+## Services Analysis
+
+This analysis examines customer churn across different services offered by the company, including phone service, internet service, online security, technical support, streaming TV, and streaming movies. The objective is to understand how service subscriptions and the availability of additional features relate to customer retention and churn behaviour.
+
+
+<img width="944" height="369" alt="{05988888-E172-4E2F-A371-D89EE50290CF}" src="https://github.com/user-attachments/assets/020afd13-269d-47ae-8de1-f7762113b3de" />
+
+1. Churn by Phone Service
+
+To examine customer churn among customers with and without phone service and identify differences in their customer retention patterns.
+
+Results and Key Insights:
+- With Phone Service: 4,662 customers were retained, while 1,699 churned.
+- Without Phone Service: 512 customers were retained, while 170 churned.
+- Customers with phone service recorded a higher churn count of 1,699 compared to 170 among customers without phone service.
+- The difference in churn counts should be considered alongside the much larger number of customers who subscribed to phone service.
+
+2. Churn by Internet Service
+
+To examine customer churn across different internet service categories and identify differences in customer retention patterns.
+
+Results and Key Insights:
+- DSL: 1,962 customers were retained, while 459 churned.
+- Fiber Optic: 1,799 customers were retained, while 1,297 churned.
+- No Internet Service: 1,413 customers were retained, while 113 churned.
+- Fiber optic customers recorded the highest churn count of 1,297, considerably higher than the other two categories.
+- Customers without internet service recorded the lowest churn count, with 113 departures.
+
+3. Churn by Online Security
+
+To examine customer churn among customers with and without online security and identify differences in their customer retention patterns.
+
+Results and Key Insights:
+- No Online Security: 2,037 customers were retained, while 1,461 churned.
+- Yes Online Security: 1,724 customers were retained, while 295 churned.
+- No Internet Service: 1,413 customers were retained, while 113 churned.
+- Customers without online security recorded the highest churn count, with 1,461 departures.
+- Customers with online security recorded considerably fewer churn cases, with 295 departures.
+
+4. Churn by Tech Support
+
+To examine customer churn among customers with and without technical support and identify differences in their customer retention patterns.
+
+Results and Key Insights:
+- No Tech Support: 2,027 customers were retained, while 1,446 churned.
+- Yes Tech Support: 1,734 customers were retained, while 310 churned.
+- No Internet Service: 1,413 customers were retained, while 113 churned.
+- Customers without technical support recorded the highest churn count, with 1,446 departures.
+- Customers with technical support recorded considerably fewer churn cases, with 310 departures.
+
+5. Churn by Streaming TV
+
+To examine customer churn among customers who subscribe to streaming TV and those who do not, and identify differences in their customer retention patterns.
+
+Results and Key Insights:
+- No Streaming TV: 1,868 customers were retained, while 942 churned.
+- Yes Streaming TV: 1,893 customers were retained, while 814 churned.
+- No Internet Service: 1,413 customers were retained, while 113 churned.
+- Customers without streaming TV recorded a higher churn count of 942 compared to 814 among customers with streaming TV.
+- The difference in churn counts between the two streaming TV groups is relatively small.
+
+6.  Churn by Streaming Movies
+
+To examine customer churn among customers who subscribe to streaming movies and those who do not, and identify differences in their customer retention patterns.
+
+Results and Key Insights:
+- No Streaming Movies: 1,847 customers were retained, while 938 churned.
+- Yes Streaming Movies: 1,914 customers were retained, while 818 churned.
+- No Internet Service: 1,413 customers were retained, while 113 churned.
+- Customers without streaming movies recorded a slightly higher churn count of 938 compared to 818 among customers with streaming movies.
+- The difference in churn counts between the two streaming movie groups is relatively small.
+
+
+
+
+
+
+
 
 
 
