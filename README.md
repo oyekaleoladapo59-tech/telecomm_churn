@@ -539,6 +539,9 @@ The telecom company should prioritise improving the early customer experience, s
 
 ## THE DASHBOARD
 
+<img width="762" height="458" alt="{7F85DF6E-D756-45EC-88D5-9BB486335732}" src="https://github.com/user-attachments/assets/5a025646-4b20-4735-88d3-394d56895851" />
+
+
 ## CONCLUSION
 
 This project analysed the Telco Customer Churn dataset to identify customer retention patterns and understand factors associated with customer attrition. MySQL was used for data cleaning, preparation, and exploratory analysis, while Microsoft Excel was used to create PivotTables, charts, and visual representations of the findings.
