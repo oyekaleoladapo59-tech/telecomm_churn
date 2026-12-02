@@ -37,18 +37,15 @@ UPDATE telco_customer_raw
 SET TotalCharges = '0'
 where TotalCharges is null or TotalCharges = '';
 
-
-
-
 alter table telco_customer_raw
 modify column TotalCharges decimal (10,2);
-
 
 describe telco_customer_raw;
 
 select TotalCharges
 from telco_customer_raw
 limit 10;
+
 #converting senior citizen value 0/1 to no/yes
 SELECT DISTINCT SeniorCitizen
 FROM telco_customer_raw;
